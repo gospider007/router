@@ -2,7 +2,7 @@ module github.com/gospider007/router
 
 go 1.27.0
 
-require github.com/gin-gonic/gin v1.12.0
+require github.com/gin-gonic/gin v1.13.0
 
 require (
 	github.com/bytedance/gopkg v0.2.0 // indirect
